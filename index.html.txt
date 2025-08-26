@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Intermedia</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f2f2f2;
+            padding: 50px;
+        }
+        h1 {
+            color: #333;
+        }
+        .button {
+            display: inline-block;
+            padding: 15px 30px;
+            margin: 20px;
+            font-size: 18px;
+            color: #fff;
+            background-color: #007bff;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: background-color 0.3s;
+        }
+        .button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <h1>¡Elige tu destino!</h1>
+    <!-- Botones actuales de prueba -->
+    <a href="https://www.pinterest.com" class="button" target="_blank">Facebook</a>
+    <a href="https://www.youtube.com" class="button" target="_blank">Página Web</a>
+
+    <p>Cuando tengas las páginas definitivas, reemplaza los enlaces de arriba.</p>
+</body>
+</html>
